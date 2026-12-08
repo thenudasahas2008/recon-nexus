@@ -6,7 +6,7 @@ from reconnexus.engine import ReconEngine
 
 def main():
     parser = argparse.ArgumentParser(
-        description="ReconNexus — Attack Surface Management & OSINT Reconnaissance Framework"
+        description="ReconNexus - Attack Surface Management & OSINT Reconnaissance Framework"
     )
     parser.add_argument("target", help="Target domain or IP address (e.g. example.com)")
     parser.add_argument("--json", action="store_true", help="Output results as JSON")

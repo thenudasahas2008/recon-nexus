@@ -1,4 +1,4 @@
-# ReconNexus — Attack Surface Management (ASM) & OSINT Reconnaissance Framework
+# ReconNexus - Attack Surface Management (ASM) & OSINT Reconnaissance Framework
 
 [![Recon: ASM](https://img.shields.io/badge/Security-Attack%20Surface-orange.svg)](#)
 [![Python: 3.11+](https://img.shields.io/badge/Python-3.11%2B-blue.svg)](#)
